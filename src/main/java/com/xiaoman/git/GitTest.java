@@ -1,0 +1,12 @@
+package com.xiaoman.git;
+
+/**
+ * @ClassName: GitTest
+ * @Author: xiaoMan
+ * @Date: 2026/3/17 20:06
+ */
+public class GitTest {
+    public static void main(String[] args) {
+        System.out.println("hello git");
+    }
+}
